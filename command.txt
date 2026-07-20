@@ -1,0 +1,6 @@
+admin@ceibatech.com
+AdminCeiba123!
+
+
+
+docker unpause rag_postgres rag_redis rag_chromadb rag_backend rag_celery_worker rag_frontend rag_nginx 2>&1

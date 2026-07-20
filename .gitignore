@@ -1,0 +1,32 @@
+# Environment / secrets
+.env
+*.env
+!*.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Storage / runtime data
+storage/
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
+
+# Nginx TLS material
+nginx/ssl/*.pem
+nginx/ssl/*.key
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
